@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Account, billing or security
+    url: https://trustedhello.com/developers
+    about: Please email contactus@trustedhello.com instead. Issues here are public.

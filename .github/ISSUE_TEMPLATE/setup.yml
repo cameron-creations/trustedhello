@@ -1,0 +1,18 @@
+name: Setup problem or idea
+description: Tell us what went wrong while connecting, or what would help.
+body:
+  - type: markdown
+    attributes:
+      value: This page is public. Leave out keys, real phone numbers and anything about your account.
+  - type: input
+    id: app
+    attributes:
+      label: Which AI app or client are you using?
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, or what would help?
+    validations:
+      required: true

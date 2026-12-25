@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.trustedhello/scam-check",
+  "title": "TrustedHello Scam Check",
+  "description": "Check US phone numbers for signs of a scam and count FTC reports. Prepaid, 1 to 5 cents a check.",
+  "version": "1.0.0",
+  "websiteUrl": "https://trustedhello.com/developers",
+  "icons": [
+    { "src": "https://trustedhello.com/logo.png", "mimeType": "image/png" }
+  ],
+  "remotes": [
+    { "type": "streamable-http", "url": "https://api.trustedhello.com/mcp" }
+  ]
+}
